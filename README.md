@@ -25,7 +25,4 @@ Here is the link to tracking of bubbles in video: https://drive.google.com/file/
 [![Video](https://github.com/shradhautk/He-Bubble-Video-Tracking/assets/101154495/ad8f25f6-2207-47b3-be4c-0e4ab30927f9)](https://youtube.com/shorts/hTLPorkpK7k?feature=share)
 
 
-<video width="320" height="240" controls autoplay>
-    <source src="https://youtube.com/shorts/hTLPorkpK7k?feature=share" type="video/mp4">
-    Your browser does not support the video tag.
-</video>
+
